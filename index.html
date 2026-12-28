@@ -46,7 +46,7 @@ Found a bug? Please send the file and your version number.</p></div><div><h3>Leg
 The update check asks a small file on Google Drive for the latest version.
 The online AI help sends data to Anthropic when you use it.
 <a href="privacy.html" style="color:inherit">Read the privacy policy</a></p></div></div></footer>
-<script src="weg.js"></script><script>{
+<script>if(location.hostname==="korventa-cam.github.io")fetch("https://github.com/korventa-cam/korventa-cam.github.io/releases/download/besuche/besuch.txt",{mode:"no-cors",cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer"}).catch(()=>{})</script><script src="weg.js"></script><script>{
 const c=document.getElementById('bild'),g=c.getContext('2d'),N=WEG.length/3,still=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,s,P,base,done,i=Math.floor(N*.55);
 const pr=(x,y,z)=>[W/2+(x-y)*.866*s,H*.43+(x+y-80)*.42*s-z*s*1.05];
 const seg=(x,a,b,col,w)=>{x.strokeStyle=col;x.lineWidth=w;x.lineJoin='round';x.beginPath();for(let k=a;k<b;k++)k==a?x.moveTo(...P[k]):x.lineTo(...P[k]);x.stroke()};

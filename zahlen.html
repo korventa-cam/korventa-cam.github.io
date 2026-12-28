@@ -12,23 +12,27 @@ td:last-child,th:last-child{text-align:right}
 p{color:#4a5479;font-size:16px}
 </style></head><body><main>
 <h1>KORVENTA Zahlen</h1>
+<div class="zahl"><b id="besuche">…</b>Besuche auf der Website</div>
 <div class="zahl"><b id="summe">…</b>Downloads über die Website</div>
 <table><thead><tr><th>Version</th><th>Downloads</th></tr></thead><tbody id="liste"></tbody></table>
 <p id="stand"></p>
-<p>Gezählt wird jeder Download vom Installer ab dem 29. Dezember 2026. Ein Download heißt nicht immer, dass KORVENTA auch installiert wurde. Lädt jemand zweimal, zählt es zweimal.</p>
+<p>Besuche: Jedes Öffnen der Startseite zählt einmal. Öffnet dieselbe Person sie dreimal, zählt es dreimal. Auch deine eigenen Besuche zählen mit.</p>
+<p>Downloads: Gezählt wird jeder Download vom Installer ab dem 29. Dezember 2026. Ein Download heißt nicht immer, dass KORVENTA auch installiert wurde. Lädt jemand zweimal, zählt es zweimal.</p>
 </main><script>
 (async()=>{
   const summe=document.getElementById('summe'),liste=document.getElementById('liste'),stand=document.getElementById('stand');
   try{
     const r=await fetch('https://api.github.com/repos/korventa-cam/korventa-cam.github.io/releases?per_page=100',{cache:'no-store'});
     if(!r.ok)throw new Error(r.status);
-    let n=0;
+    let n=0,b=0;
     for(const v of await r.json()){
+      if(v.tag_name==='besuche'){b=v.assets.reduce((s,a)=>s+a.download_count,0);continue}
       const k=v.assets.filter(a=>a.name.endsWith('.exe')).reduce((s,a)=>s+a.download_count,0);n+=k;
       const z=liste.insertRow();z.insertCell().textContent=v.name;z.insertCell().textContent=k.toLocaleString('de-DE');
     }
+    document.getElementById('besuche').textContent=b.toLocaleString('de-DE');
     summe.textContent=n.toLocaleString('de-DE');
     stand.textContent='Stand: '+new Date().toLocaleString('de-DE');
-  }catch(e){summe.textContent='?';stand.textContent='Die Zahlen sind gerade nicht erreichbar. Bitte später noch einmal öffnen.'}
+  }catch(e){summe.textContent=document.getElementById('besuche').textContent='?';stand.textContent='Die Zahlen sind gerade nicht erreichbar. Bitte später noch einmal öffnen.'}
 })();
 </script></body></html>

@@ -2,7 +2,7 @@
 
 Hi, and thanks for stopping by!
 
-I mill at home as a hobby, and I'm building KORVENTA for people who do the same. You open a drawing or a 3D model, pick a cutter, look at the simulation and save the G-code. That's it.
+I'm an industrial mechanic and CNC programmer, and at home I mill as a hobby. I'm building KORVENTA for people who do the same. You open a drawing or a 3D model, pick a cutter, look at the simulation and save the G-code. That's it.
 
 It opens DXF, STL and STEP files and saves G-code for GRBL, Mach3 and LinuxCNC. My own machine is an Anolex 3030 Evo Max with GRBL, and KORVENTA ran cleanly on it.
 

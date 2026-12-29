@@ -8,7 +8,7 @@ It opens DXF, STL and STEP files and saves G-code for GRBL, Mach3 and LinuxCNC. 
 
 ### [Download KORVENTA for Windows 10 and 11](https://github.com/korventa-cam/korventa-cam.github.io/releases/latest/download/KORVENTA_Setup.exe)
 
-[Website](https://korventa-cam.github.io/) · [40 second video](https://korventa-cam.github.io/#video) · [What's new](https://korventa-cam.github.io/#new) · [Write to me](https://korventa-cam.github.io/#contact)
+[Website](https://korventa-cam.github.io/) · [50 second video](https://korventa-cam.github.io/#video) · [What's new](https://korventa-cam.github.io/#new) · [Write to me](https://korventa-cam.github.io/#contact)
 
 [![An impeller in a four-jaw chuck, simulated in KORVENTA](impeller.jpg)](https://korventa-cam.github.io/)
 

@@ -1,18 +1,18 @@
 # KORVENTA CAM
 
-**From drawing to G-code. Made specifically for hobby CNC users.**
+Hi, and thanks for stopping by!
 
-KORVENTA opens DXF, STL and STEP files, calculates the toolpath, shows it in a simulation and saves G-code for GRBL, Mach3 and LinuxCNC.
+I mill at home as a hobby, and I'm building KORVENTA for people who do the same. You open a drawing or a 3D model, pick a cutter, look at the simulation and save the G-code. That's it.
 
-### [Download for Windows 10 and 11](https://github.com/korventa-cam/korventa-cam.github.io/releases/latest/download/KORVENTA_Setup.exe)
+It opens DXF, STL and STEP files and saves G-code for GRBL, Mach3 and LinuxCNC. My own machine is an Anolex 3030 Evo Max with GRBL, and KORVENTA ran cleanly on it.
 
-[Website](https://korventa-cam.github.io/) · [What's new](https://korventa-cam.github.io/#new) · [Contact](https://korventa-cam.github.io/#contact)
+### [Download KORVENTA for Windows 10 and 11](https://github.com/korventa-cam/korventa-cam.github.io/releases/latest/download/KORVENTA_Setup.exe)
 
-[![Simulation of an impeller in a four-jaw chuck](impeller.jpg)](https://korventa-cam.github.io/)
+[Website](https://korventa-cam.github.io/) · [40 second video](https://korventa-cam.github.io/#video) · [What's new](https://korventa-cam.github.io/#new) · [Write to me](https://korventa-cam.github.io/#contact)
 
-[Watch the 40 second video](https://korventa-cam.github.io/#video)
+[![An impeller in a four-jaw chuck, simulated in KORVENTA](impeller.jpg)](https://korventa-cam.github.io/)
 
-## What you can mill
+## What you can make with it
 
 | Contour | Pocket | V-carving |
 |---|---|---|
@@ -22,23 +22,19 @@ KORVENTA opens DXF, STL and STEP files, calculates the toolpath, shows it in a s
 |---|---|
 | ![3D roughing](roughing.jpg) | ![3D finishing](finishing.jpg) |
 
-- Drilling, facing, chamfers, internal threads and engraving
-- Make a relief from a photo, edit it and mill it
-- Automatic planning picks a cutter for each step
-- 11 vises and chucks, 8 machine beds
-- Checks whether the cutter or the holder would hit the jaws or the stock
-- In English, German, Spanish, Italian and Arabic
+You can also drill, face, chamfer, cut internal threads and engrave. Or turn a photo into a relief, touch it up yourself and mill it.
 
-## Basic and Pro
+Not sure where to start? Automatic planning looks at your 3D model and picks a cutter for each step. You can put your part in one of 11 vises and chucks, and KORVENTA warns you if the cutter or the holder would hit the jaws.
 
-| Basic | Pro |
-|---|---|
-| Permanently free of charge | All Pro features are free for the first 60 days |
-| DXF drawings, 2.5D parts from STL and STEP, reliefs, contour, pocket, drilling, engraving, G-code | Everything in Basic, plus 3D milling of curved and sloped surfaces, stock and vise, collision check |
+The program speaks English, German, Spanish, Italian and Arabic.
 
-The trial needs no key and ends by itself.
+## What does it cost?
 
-## What PC do I need?
+Basic is permanently free of charge. That covers DXF drawings, 2.5D parts from STL and STEP, reliefs, drilling, engraving and saving G-code.
+
+Pro adds 3D milling of curved surfaces, stock and vise, and the collision check. You can try all of it free for 60 days. You don't need a key, and the trial simply ends by itself.
+
+## Will it run on my PC?
 
 - **Windows:** 10 or 11
 - **Intel:** at least Core i5 from 2013, better from 2018
@@ -46,22 +42,22 @@ The trial needs no key and ends by itself.
 - **Memory:** at least 8 GB, better 16 GB
 - **Recommended:** a PC with a graphics card
 
-## How to install
+## Installing it
 
-1. Download `KORVENTA_Setup.exe` and double-click it.
-2. The installer is not signed yet, so Windows may show a warning. Click "More info", then "Run anyway".
-3. Follow the steps. You do not need administrator rights.
+Double-click `KORVENTA_Setup.exe` and follow the steps. Windows will probably show a warning, because I haven't signed the installer yet. Click "More info", then "Run anyway".
 
-## Test version: run it in the air first
+## Please be careful
 
-KORVENTA can still have bugs. Run every G-code file without material first, for example with Z zero set 50 mm higher. Stay at the machine and keep the emergency stop within reach.
+This is still a test version and it can have bugs. Run every G-code file in the air first, without material, for example with Z zero set 50 mm higher. Stay at the machine and keep the emergency stop within reach.
 
-## Found a bug?
+## Tell me what you think
 
-In KORVENTA, open "Help" and then "Contact", or write to us through the [website](https://korventa-cam.github.io/#contact).
+Something doesn't work? Something is missing? Please tell me, that helps me a lot. In KORVENTA, open "Help" and then "Contact", or [write to me here](https://korventa-cam.github.io/#contact). I'd also love to hear which machine you use.
+
+Happy milling!
 
 ---
 
-This project contains the website and the installer. The source code of KORVENTA is not public.
+You'll find the website and the installer here. The source code of KORVENTA is not public.
 
 [Legal notice](https://korventa-cam.github.io/legal.html) · [Privacy](https://korventa-cam.github.io/privacy.html)

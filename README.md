@@ -34,7 +34,7 @@ Basic is permanently free of charge. That covers DXF drawings, 2.5D parts from S
 
 Pro adds 3D milling of curved surfaces, stock and vise, and the collision check. You can try all of it free for 60 days. You don't need a key, and the trial simply ends by itself.
 
-Pro isn't on sale yet. The launch price will be €49, paid once, with 1 year of updates included. After that, another year of updates costs €19, only if you want it. No subscription, and Pro keeps working without it.
+Pro isn't on sale yet. The launch price will be €49, paid once, with 1 year of updates included. After that, another year of updates costs €15, only if you want it. No subscription, and Pro keeps working without it.
 
 ## Will it run on my PC?
 

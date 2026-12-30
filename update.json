@@ -1,7 +1,7 @@
 {
- "version": "1.0.41",
- "bau": 51,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.41/KORVENTA_Update.exe",
- "hinweis": "Automatisch planen beim Relief: Geschlichtet wird jetzt immer nur mit geraden Bahnen, auch in engen Ecken; Fehler behoben: Beim Relief fuhr der Fräser an kleinen Flächen sehr lange herum; Der Update-Knopf wird jetzt von allein rot, kurz nachdem eine neue Version online ist, ohne Neustart.",
- "hinweis_en": "Automatic planning for reliefs: finishing now always uses straight passes only, even in tight corners; Fixed: on reliefs the cutter lingered around small flat spots for a very long time; The update button now turns red on its own shortly after a new version is online, no restart needed."
+ "version": "1.0.44",
+ "bau": 54,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.44/KORVENTA_Update.exe",
+ "hinweis": "Neu: Profi-Relief. Aus einem Foto wird ein sehr feines Relief, auf Wunsch mit Fell bei Tieren (in der Testzeit frei, danach in KORVENTA Pro); Das Profi-Relief lädt beim ersten Mal eine KI-Datei (1,4 GB), deine Fotos bleiben auf deinem Computer; Automatisch planen beim Relief: Geschlichtet wird jetzt immer nur mit geraden Bahnen, auch in engen Ecken.",
+ "hinweis_en": "New: Pro relief. Turns a photo into a very fine relief, with fur for animals if you like (free during the trial, then part of KORVENTA Pro); The Pro relief downloads an AI file (1.4 GB) the first time, your photos stay on your computer; Automatic planning for reliefs: finishing now always uses straight passes only, even in tight corners."
 }

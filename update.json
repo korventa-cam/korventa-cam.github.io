@@ -1,7 +1,7 @@
 {
- "version": "1.0.40",
- "bau": 50,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.40/KORVENTA_Update.exe",
- "hinweis": "Der Update-Knopf wird jetzt von allein rot, kurz nachdem eine neue Version online ist, ohne Neustart; Oben rechts gibt es nur noch den Daumen hoch; „3D-Profi“ hat ein eigenes Symbol in Gold und sieht nicht mehr aus wie „Verwalten“.",
- "hinweis_en": "The update button now turns red on its own shortly after a new version is online, no restart needed; Only the thumbs up is left in the top right corner; “3D pro” has its own golden icon, and “Manage” is now called “Tool Manage”."
+ "version": "1.0.41",
+ "bau": 51,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.41/KORVENTA_Update.exe",
+ "hinweis": "Automatisch planen beim Relief: Geschlichtet wird jetzt immer nur mit geraden Bahnen, auch in engen Ecken; Fehler behoben: Beim Relief fuhr der Fräser an kleinen Flächen sehr lange herum; Der Update-Knopf wird jetzt von allein rot, kurz nachdem eine neue Version online ist, ohne Neustart.",
+ "hinweis_en": "Automatic planning for reliefs: finishing now always uses straight passes only, even in tight corners; Fixed: on reliefs the cutter lingered around small flat spots for a very long time; The update button now turns red on its own shortly after a new version is online, no restart needed."
 }

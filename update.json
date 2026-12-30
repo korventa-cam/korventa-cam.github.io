@@ -1,7 +1,7 @@
 {
- "version": "1.0.44",
- "bau": 54,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.44/KORVENTA_Update.exe",
- "hinweis": "Neu: Profi-Relief. Aus einem Foto wird ein sehr feines Relief, auf Wunsch mit Fell bei Tieren (in der Testzeit frei, danach in KORVENTA Pro); Das Profi-Relief lädt beim ersten Mal eine KI-Datei (1,4 GB), deine Fotos bleiben auf deinem Computer; Automatisch planen beim Relief: Geschlichtet wird jetzt immer nur mit geraden Bahnen, auch in engen Ecken.",
- "hinweis_en": "New: Pro relief. Turns a photo into a very fine relief, with fur for animals if you like (free during the trial, then part of KORVENTA Pro); The Pro relief downloads an AI file (1.4 GB) the first time, your photos stay on your computer; Automatic planning for reliefs: finishing now always uses straight passes only, even in tight corners."
+ "version": "1.0.45",
+ "bau": 55,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.45/KORVENTA_Update.exe",
+ "hinweis": "Neu: Anschlag am Schraubstock in vier Bauarten, mit eigenem Knopf unter „Maschinenbett“. Auf Wunsch liegt der Nullpunkt genau an dieser Ecke; KORVENTA warnt, wenn Fräser, Schaft oder Halter an den Anschlag stoßen; Auch neu geprüft: ein dicker Fräserschaft, der an eine Backe stößt.",
+ "hinweis_en": "New: work stop on the vise in four designs, with its own button below “Machine bed”. If you like, the zero point sits exactly at that corner; KORVENTA warns if the cutter, shank or holder hits the work stop; Also checked now: a thick cutter shank hitting a jaw."
 }

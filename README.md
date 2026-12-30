@@ -8,9 +8,9 @@ It opens DXF, STL and STEP files and saves G-code for GRBL, Mach3 and LinuxCNC. 
 
 ### [Download KORVENTA for Windows 10 and 11](https://github.com/korventa-cam/korventa-cam.github.io/releases/latest/download/KORVENTA_Setup.exe)
 
-[Website](https://korventa-cam.github.io/) · [50 second video](https://korventa-cam.github.io/#video) · [What's new](https://korventa-cam.github.io/#new) · [Write to me](https://korventa-cam.github.io/#contact)
+[Website](https://korventa-cam.com/) · [50 second video](https://korventa-cam.com/#video) · [What's new](https://korventa-cam.com/#new) · [Write to me](https://korventa-cam.com/#contact)
 
-[![An impeller in a four-jaw chuck, simulated in KORVENTA](impeller.jpg)](https://korventa-cam.github.io/)
+[![An impeller in a four-jaw chuck, simulated in KORVENTA](impeller.jpg)](https://korventa-cam.com/)
 
 ## What you can make with it
 
@@ -54,7 +54,7 @@ This is still a test version and it can have bugs. Run every G-code file in the 
 
 ## Tell me what you think
 
-Something doesn't work? Something is missing? Please tell me, that helps me a lot. In KORVENTA, open "Help" and then "Contact", or [write to me here](https://korventa-cam.github.io/#contact). I'd also love to hear which machine you use.
+Something doesn't work? Something is missing? Please tell me, that helps me a lot. In KORVENTA, open "Help" and then "Contact", or [write to me here](https://korventa-cam.com/#contact). I'd also love to hear which machine you use.
 
 Happy milling!
 
@@ -62,4 +62,4 @@ Happy milling!
 
 You'll find the website and the installer here. The source code of KORVENTA is not public.
 
-[Legal notice](https://korventa-cam.github.io/legal.html) · [Privacy](https://korventa-cam.github.io/privacy.html)
+[Legal notice](https://korventa-cam.com/legal.html) · [Privacy](https://korventa-cam.com/privacy.html)

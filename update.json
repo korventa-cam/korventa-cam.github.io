@@ -1,0 +1,7 @@
+{
+ "version": "1.0.40",
+ "bau": 50,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.40/KORVENTA_Update.exe",
+ "hinweis": "Der Update-Knopf wird jetzt von allein rot, kurz nachdem eine neue Version online ist, ohne Neustart; Oben rechts gibt es nur noch den Daumen hoch; „3D-Profi“ hat ein eigenes Symbol in Gold und sieht nicht mehr aus wie „Verwalten“.",
+ "hinweis_en": "The update button now turns red on its own shortly after a new version is online, no restart needed; Only the thumbs up is left in the top right corner; “3D pro” has its own golden icon, and “Manage” is now called “Tool Manage”."
+}

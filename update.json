@@ -1,7 +1,7 @@
 {
- "version": "1.0.46",
- "bau": 56,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.46/KORVENTA_Update.exe",
- "hinweis": "Neu: KORVENTA rechnet jetzt auch in Zoll. Einstellungen > Maße > Zoll (inch), dann neu starten. Auch Brüche wie 1/4 kannst du eintippen; In Zoll wird auch der G-Code in Zoll geschrieben (G20). Das kannst du im selben Menü ausschalten; Dazu 13 Zoll-Werkzeuge: Schaftfräser, Kugelfräser und Bohrer von 1/16 bis 1/2.",
- "hinweis_en": "New: KORVENTA now works in inches. Settings > Units > Inches, then restart. You can type fractions like 1/4 too; In inch mode the G-code is written in inches as well (G20). You can switch that off in the same menu; Plus 13 inch tools: end mills, ball nose cutters and drills from 1/16 to 1/2."
+ "version": "1.0.47",
+ "bau": 57,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.47/KORVENTA_Update.exe",
+ "hinweis": "Behoben: Beim runden Rohteil blieb nach „Automatisch planen“ am Rand Material stehen; Neu: KORVENTA fragt, ob bis zum ganzen Rand vom Rohteil gefräst werden soll. Bei „Automatisch planen“ und beim Wählen von Schruppen oder Schlichten; Neu: KORVENTA rechnet jetzt auch in Zoll. Einstellungen > Maße > Zoll (inch), dann neu starten. Auch Brüche wie 1/4 kannst du eintippen.",
+ "hinweis_en": "Fixed: with round stock, material was left standing at the edge after Automatic planning; New: KORVENTA asks if you want to mill all the way to the edge of the stock. In Automatic planning and when you choose roughing or finishing; New: KORVENTA now works in inches. Settings > Units > Inches, then restart. You can type fractions like 1/4 too."
 }

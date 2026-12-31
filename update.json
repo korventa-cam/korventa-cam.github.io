@@ -1,7 +1,7 @@
 {
- "version": "1.0.49",
- "bau": 59,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.49/KORVENTA_Update.exe",
- "hinweis": "Neu: 2,5D und 3D sind jetzt getrennte Fenster. Bei 2,5D steht nur noch, was zu 2,5D gehört, bei 3D nur, was zu 3D gehört; Einfacher: Nach dem Klick auf eine Operation stehen Bahnen mit Bild, Fräser und Werte gleich im selben Fenster, mit einer Erklärung in einem Satz; Neu: Hast du keinen eigenen Fräser gewählt, nimmt KORVENTA beim 3D-Fräsen von selbst einen passenden.",
- "hinweis_en": "New: 2.5D and 3D now have separate windows. The 2.5D window only shows 2.5D operations, the 3D window only 3D; Easier: click an operation and the paths with pictures, the cutter and all values are right there in the same window, explained in one sentence; New: if you have not picked a cutter yourself, KORVENTA picks a suitable one for 3D milling."
+ "version": "1.0.50",
+ "bau": 60,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.50/KORVENTA_Update.exe",
+ "hinweis": "Behoben: Beim Schlichten von Hand blieb am Rand vom Rohteil oft eine kleine Stufe stehen. „Ja, bis zum Rand“ ist jetzt schon vorgewählt; Behoben: Auf einem langsamen oder ausgelasteten PC nannte KORVENTA manchmal eine längere Schneide als nötig; Der Knopf „3D fräsen“ sieht jetzt aus wie „2,5D fräsen“ und „Automatisch planen“.",
+ "hinweis_en": "Fixed: when you set up finishing by hand, a small step was often left at the edge of the stock. “Yes, to the edge” is now preselected; Fixed: on a slow or busy PC, KORVENTA sometimes asked for a longer cutting edge than needed; The “3D milling” button now matches “2.5D milling” and “Automatic planning”."
 }

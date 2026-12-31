@@ -1,7 +1,7 @@
 {
- "version": "1.0.47",
- "bau": 57,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.47/KORVENTA_Update.exe",
- "hinweis": "Behoben: Beim runden Rohteil blieb nach „Automatisch planen“ am Rand Material stehen; Neu: KORVENTA fragt, ob bis zum ganzen Rand vom Rohteil gefräst werden soll. Bei „Automatisch planen“ und beim Wählen von Schruppen oder Schlichten; Neu: KORVENTA rechnet jetzt auch in Zoll. Einstellungen > Maße > Zoll (inch), dann neu starten. Auch Brüche wie 1/4 kannst du eintippen.",
- "hinweis_en": "Fixed: with round stock, material was left standing at the edge after Automatic planning; New: KORVENTA asks if you want to mill all the way to the edge of the stock. In Automatic planning and when you choose roughing or finishing; New: KORVENTA now works in inches. Settings > Units > Inches, then restart. You can type fractions like 1/4 too."
+ "version": "1.0.48",
+ "bau": 58,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.48/KORVENTA_Update.exe",
+ "hinweis": "Behoben: In engen Nuten, die genau so breit wie der Fräser sind, blieb Material stehen. Jetzt nimmt „Automatisch planen“ dafür einen kleineren Fräser; Behoben: Beim Schruppen fuhr der Fräser manchmal in den Anschlag, und an Kanten schnitt er manchmal zu tief (meist 0,1 mm, bei einem Testteil 0,8 mm); Neu: Der Soll/Ist-Vergleich zeigt auch das Material, das neben dem Teil am Rand und am Boden stehen bleibt.",
+ "hinweis_en": "Fixed: slots exactly as wide as the cutter were left unmilled. Automatic planning now picks a smaller cutter for them; Fixed: roughing could run into the work stop, and at edges it sometimes cut too deep (usually 0.1 mm, 0.8 mm on one test part); New: the comparison with the model also shows material left beside the part, at the edge and on the floor."
 }

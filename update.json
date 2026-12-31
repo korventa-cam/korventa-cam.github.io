@@ -1,7 +1,7 @@
 {
- "version": "1.0.45",
- "bau": 55,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.45/KORVENTA_Update.exe",
- "hinweis": "Neu: Anschlag am Schraubstock in vier Bauarten, mit eigenem Knopf unter „Maschinenbett“. Auf Wunsch liegt der Nullpunkt genau an dieser Ecke; KORVENTA warnt, wenn Fräser, Schaft oder Halter an den Anschlag stoßen; Auch neu geprüft: ein dicker Fräserschaft, der an eine Backe stößt.",
- "hinweis_en": "New: work stop on the vise in four designs, with its own button below “Machine bed”. If you like, the zero point sits exactly at that corner; KORVENTA warns if the cutter, shank or holder hits the work stop; Also checked now: a thick cutter shank hitting a jaw."
+ "version": "1.0.46",
+ "bau": 56,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.46/KORVENTA_Update.exe",
+ "hinweis": "Neu: KORVENTA rechnet jetzt auch in Zoll. Einstellungen > Maße > Zoll (inch), dann neu starten. Auch Brüche wie 1/4 kannst du eintippen; In Zoll wird auch der G-Code in Zoll geschrieben (G20). Das kannst du im selben Menü ausschalten; Dazu 13 Zoll-Werkzeuge: Schaftfräser, Kugelfräser und Bohrer von 1/16 bis 1/2.",
+ "hinweis_en": "New: KORVENTA now works in inches. Settings > Units > Inches, then restart. You can type fractions like 1/4 too; In inch mode the G-code is written in inches as well (G20). You can switch that off in the same menu; Plus 13 inch tools: end mills, ball nose cutters and drills from 1/16 to 1/2."
 }

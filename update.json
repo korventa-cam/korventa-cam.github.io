@@ -1,7 +1,7 @@
 {
- "version": "1.0.56",
- "bau": 66,
+ "version": "1.0.57",
+ "bau": 67,
  "link": "https://korventa-cam.com/update.html",
- "hinweis": "Neu: Zwei weitere Anschläge am Schraubstock, ein Magnetanschlag und ein Gelenkarm. Die Höhe ist bei allen sechs einstellbar; „Verwalten“ heißt jetzt „Werkzeug verwalten“ und hat ein neues Symbol mit einem echten Fräser; Schneller beim Schruppen: Wo schon alles weg ist, hebt der Fräser ab und fährt im Eilgang weiter, statt langsam durch die Luft zu fahren.",
- "hinweis_en": "New: two more work stops for the vise, a magnetic stop and an articulated arm. The height is adjustable on all six; The tool list button is now called “Manage tools” and has a new icon with a real end mill; Faster roughing: where the material is already gone, the cutter lifts and moves on in rapid instead of crawling through the air."
+ "hinweis": "Neu: Kühlung in der 3D-Ansicht mit Gelenkschlauch und fließendem Kühlmittel. Im Fenster „Kühlung“ schaltest du sie an, aus oder blendest sie aus; Ist die Kühlung an, steht im G-Code M8 und M9. Das wirkt nur, wenn an deiner Steuerung eine Pumpe angeschlossen ist; Die Leiste ist umgeräumt: „Anschlag“ steht jetzt unter „Rohteil“, daneben ist Platz für „Kühlung“.",
+ "hinweis_en": "New: coolant in the 3D view, with a flexible hose and flowing coolant. In the “Coolant” window you switch it on, off or hide it; With coolant on, the G-code contains M8 and M9. That only does something if a pump is connected to your controller; The toolbar is rearranged: “Work stop” now sits below “Stock”, which makes room for “Coolant”."
 }

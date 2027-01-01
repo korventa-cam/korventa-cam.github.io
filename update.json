@@ -1,7 +1,7 @@
 {
- "version": "1.0.55",
- "bau": 65,
+ "version": "1.0.56",
+ "bau": 66,
  "link": "https://korventa-cam.com/update.html",
- "hinweis": "Schneller beim Schruppen: Wo schon alles weg ist, hebt der Fräser ab und fährt im Eilgang weiter, statt langsam durch die Luft zu fahren; Schneller beim Schlichten: Bahnen, die nichts mehr wegnehmen, fallen weg. Am meisten sparst du bei schrägen Flächen; Behoben: Ein Loch mit gezeichnetem Gewinde wurde dreimal gefräst. Jetzt nur noch einmal.",
- "hinweis_en": "Faster roughing: where the material is already gone, the cutter lifts and moves on in rapid instead of crawling through the air; Faster finishing: passes that remove nothing are skipped. Sloped surfaces save the most; Fixed: a hole with a drawn thread was milled three times. Now it is milled once."
+ "hinweis": "Neu: Zwei weitere Anschläge am Schraubstock, ein Magnetanschlag und ein Gelenkarm. Die Höhe ist bei allen sechs einstellbar; „Verwalten“ heißt jetzt „Werkzeug verwalten“ und hat ein neues Symbol mit einem echten Fräser; Schneller beim Schruppen: Wo schon alles weg ist, hebt der Fräser ab und fährt im Eilgang weiter, statt langsam durch die Luft zu fahren.",
+ "hinweis_en": "New: two more work stops for the vise, a magnetic stop and an articulated arm. The height is adjustable on all six; The tool list button is now called “Manage tools” and has a new icon with a real end mill; Faster roughing: where the material is already gone, the cutter lifts and moves on in rapid instead of crawling through the air."
 }

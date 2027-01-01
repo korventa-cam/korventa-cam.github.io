@@ -1,7 +1,7 @@
 {
- "version": "1.0.51",
- "bau": 61,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.51/KORVENTA_Update.exe",
- "hinweis": "Ohne Grafikkarte: Die Kanten von Schraubstock, Teil und Fräser bleiben beim Drehen und Zoomen glatt. Vorher sahen sie auf langsameren PCs stufig und wie abgebrochen aus; Behoben: Beim Schlichten von Hand blieb am Rand vom Rohteil oft eine kleine Stufe stehen. „Ja, bis zum Rand“ ist jetzt schon vorgewählt; Behoben: Auf einem langsamen oder ausgelasteten PC nannte KORVENTA manchmal eine längere Schneide als nötig.",
- "hinweis_en": "Without a graphics card: the edges of vise, part and cutter stay smooth while you rotate and zoom. On slower PCs they used to look jagged and broken; Fixed: when you set up finishing by hand, a small step was often left at the edge of the stock. “Yes, to the edge” is now preselected; Fixed: on a slow or busy PC, KORVENTA sometimes asked for a longer cutting edge than needed."
+ "version": "1.0.52",
+ "bau": 62,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.52/KORVENTA_Update.exe",
+ "hinweis": "Neu: Zwei weitere Beispiel-Teile auf der Startseite: ein Rad mit Schaufeln und eine Platte mit Gewinde; Neu: Gewinde M48 × 3 und ein großer Gewindefräser mit 16 mm. Ein gezeichnetes Gewinde erkennt KORVENTA als ein Loch; Behoben: Von unten verdeckt das Maschinenbett das Teil, und „Fit“ half dort nicht. Jetzt dreht „Fit“ die Ansicht wieder nach oben.",
+ "hinweis_en": "New: two more sample parts on the start page, a wheel with blades and a plate with a thread; New: thread M48 × 3 and a large 16 mm thread mill. A thread drawn in the model is now recognized as one hole; Fixed: seen from below, the machine bed hides the part, and “Fit” did not help. Now “Fit” turns the view back to the top."
 }

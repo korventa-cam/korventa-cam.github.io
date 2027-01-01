@@ -1,7 +1,7 @@
 {
- "version": "1.0.54",
- "bau": 64,
+ "version": "1.0.55",
+ "bau": 65,
  "link": "https://korventa-cam.com/update.html",
- "hinweis": "Neu: Im Profi-Relief kann der Hintergrund jetzt stehen bleiben. Wie hoch er wird, stellst du selbst ein; Neu: Ist im Teil ein Gewinde gezeichnet, plant „Automatisch planen“ jetzt erst das Kernloch und dann das Gewinde; Neu: KORVENTA misst gezeichnete Gewinde aus: Regelgewinde, Feingewinde, Zoll-Gewinde und Linksgewinde.",
- "hinweis_en": "New: the background can now stay in the Pro relief, and you set how high it gets; New: if a thread is drawn in your part, automatic planning now makes the core hole first and then mills the thread; New: KORVENTA measures drawn threads: coarse, fine, inch and left-hand."
+ "hinweis": "Schneller beim Schruppen: Wo schon alles weg ist, hebt der Fräser ab und fährt im Eilgang weiter, statt langsam durch die Luft zu fahren; Schneller beim Schlichten: Bahnen, die nichts mehr wegnehmen, fallen weg. Am meisten sparst du bei schrägen Flächen; Behoben: Ein Loch mit gezeichnetem Gewinde wurde dreimal gefräst. Jetzt nur noch einmal.",
+ "hinweis_en": "Faster roughing: where the material is already gone, the cutter lifts and moves on in rapid instead of crawling through the air; Faster finishing: passes that remove nothing are skipped. Sloped surfaces save the most; Fixed: a hole with a drawn thread was milled three times. Now it is milled once."
 }

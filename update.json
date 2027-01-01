@@ -1,7 +1,7 @@
 {
- "version": "1.0.52",
- "bau": 62,
- "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.52/KORVENTA_Update.exe",
- "hinweis": "Neu: Zwei weitere Beispiel-Teile auf der Startseite: ein Rad mit Schaufeln und eine Platte mit Gewinde; Neu: Gewinde M48 × 3 und ein großer Gewindefräser mit 16 mm. Ein gezeichnetes Gewinde erkennt KORVENTA als ein Loch; Behoben: Von unten verdeckt das Maschinenbett das Teil, und „Fit“ half dort nicht. Jetzt dreht „Fit“ die Ansicht wieder nach oben.",
- "hinweis_en": "New: two more sample parts on the start page, a wheel with blades and a plate with a thread; New: thread M48 × 3 and a large 16 mm thread mill. A thread drawn in the model is now recognized as one hole; Fixed: seen from below, the machine bed hides the part, and “Fit” did not help. Now “Fit” turns the view back to the top."
+ "version": "1.0.53",
+ "bau": 63,
+ "link": "https://github.com/korventa-cam/korventa-cam.github.io/releases/download/v1.0.53/KORVENTA_Update.exe",
+ "hinweis": "Behoben: Mit der rechten Maustaste ließ sich das Teil manchmal nicht verschieben, zum Beispiel beim schnellen Nachgreifen; Behoben: „Automatisch planen“ nimmt an einem gezeichneten Gewinde keinen unnötigen Kugelfräser mehr. Das spart Zeit; Behoben: Ohne Grafikkarte blieben orange Streifen in der Simulation nach dem Drehen oder einer Pause manchmal stehen.",
+ "hinweis_en": "Fixed: sometimes the right mouse button did not move the view, for example when you grabbed again quickly; Fixed: automatic planning no longer adds a needless ball nose cutter at a thread drawn in the model. That saves time; Fixed: without a graphics card, orange streaks in the simulation sometimes stayed after rotating or a pause."
 }

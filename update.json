@@ -1,7 +1,7 @@
 {
- "version": "1.0.58",
- "bau": 68,
+ "version": "1.0.59",
+ "bau": 69,
  "link": "https://korventa-cam.com/update.html",
- "hinweis": "Behoben: War die Kühlung an und die Maus kam auf den kleinen Wasserhahn im 3D-Bild, fiel die 3D-Ansicht aus; Neu: Kühlung in der 3D-Ansicht mit Gelenkschlauch und fließendem Kühlmittel. Im Fenster „Kühlung“ schaltest du sie an, aus oder blendest sie aus; Ist die Kühlung an, steht im G-Code M8 und M9. Das wirkt nur, wenn an deiner Steuerung eine Pumpe angeschlossen ist.",
- "hinweis_en": "Fixed: with the coolant on, moving the mouse over the small tap in the 3D view made the view fail; New: coolant in the 3D view, with a flexible hose and flowing coolant. In the “Coolant” window you switch it on, off or hide it; With coolant on, the G-code contains M8 and M9. That only does something if a pump is connected to your controller."
+ "hinweis": "Der Kühlschlauch ist dicker und das Kühlmittel fließt stärker; Behoben: In langen Simulationen ging das Kühlmittel auf langsamen Computern irgendwann von allein aus; Der kleine Wasserhahn im 3D-Bild sitzt jetzt ganz rechts am Rand.",
+ "hinweis_en": "The coolant hose is thicker and the coolant flows stronger; Fixed: in long simulations the coolant switched itself off at some point on slower computers; The small tap in the 3D view now sits at the far right edge."
 }

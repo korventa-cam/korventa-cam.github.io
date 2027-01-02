@@ -1,7 +1,7 @@
 {
- "version": "1.0.60",
- "bau": 70,
+ "version": "1.0.61",
+ "bau": 71,
  "link": "https://korventa-cam.com/update.html",
- "hinweis": "Ein neues Teil öffnet sich immer nur mit Halter und Fräser. Die Kühlung (auch M8/M9) schaltest du ein, wenn du sie brauchst; Behoben: Im Fenster „Simulation (Grafikkarte)“ fehlten Kühlschlauch, Kühlmittel und der kleine Wasserhahn; Es fließt noch mehr Kühlmittel, und es bremst die Simulation weniger.",
- "hinweis_en": "A new part now always opens with just the holder and the cutter. Switch the coolant (and M8/M9) on when you need it; Fixed: the “Simulation (graphics card)” window was missing the hose, the coolant and the small tap; Even more coolant flows now, and it slows the simulation down less."
+ "hinweis": "Neu unten: Schalter für die Maße, links mm, rechts inch. Dein Teil bleibt dabei offen; Unten steht jetzt alles in einer Linie; Fenster „3D fräsen“ neu geordnet: schmaler, ohne Scrollen, mit goldenen Knöpfen „3D Pro“ und „3D-Muster“.",
+ "hinweis_en": "New at the bottom: a switch for the units, mm on the left, inch on the right. Your part stays open; Everything at the bottom now sits in one line; The “3D milling” window is rearranged: narrower, no scrolling, with golden “3D Pro” and “3D pattern” buttons."
 }

@@ -1,7 +1,7 @@
 {
- "version": "1.0.59",
- "bau": 69,
+ "version": "1.0.60",
+ "bau": 70,
  "link": "https://korventa-cam.com/update.html",
- "hinweis": "Der Kühlschlauch ist dicker und das Kühlmittel fließt stärker; Behoben: In langen Simulationen ging das Kühlmittel auf langsamen Computern irgendwann von allein aus; Der kleine Wasserhahn im 3D-Bild sitzt jetzt ganz rechts am Rand.",
- "hinweis_en": "The coolant hose is thicker and the coolant flows stronger; Fixed: in long simulations the coolant switched itself off at some point on slower computers; The small tap in the 3D view now sits at the far right edge."
+ "hinweis": "Ein neues Teil öffnet sich immer nur mit Halter und Fräser. Die Kühlung (auch M8/M9) schaltest du ein, wenn du sie brauchst; Behoben: Im Fenster „Simulation (Grafikkarte)“ fehlten Kühlschlauch, Kühlmittel und der kleine Wasserhahn; Es fließt noch mehr Kühlmittel, und es bremst die Simulation weniger.",
+ "hinweis_en": "A new part now always opens with just the holder and the cutter. Switch the coolant (and M8/M9) on when you need it; Fixed: the “Simulation (graphics card)” window was missing the hose, the coolant and the small tap; Even more coolant flows now, and it slows the simulation down less."
 }

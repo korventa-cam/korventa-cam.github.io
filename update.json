@@ -1,7 +1,7 @@
 {
- "version": "1.0.61",
- "bau": 71,
+ "version": "1.0.62",
+ "bau": 72,
  "link": "https://korventa-cam.com/update.html",
- "hinweis": "Neu unten: Schalter für die Maße, links mm, rechts inch. Dein Teil bleibt dabei offen; Unten steht jetzt alles in einer Linie; Fenster „3D fräsen“ neu geordnet: schmaler, ohne Scrollen, mit goldenen Knöpfen „3D Pro“ und „3D-Muster“.",
- "hinweis_en": "New at the bottom: a switch for the units, mm on the left, inch on the right. Your part stays open; Everything at the bottom now sits in one line; The “3D milling” window is rearranged: narrower, no scrolling, with golden “3D Pro” and “3D pattern” buttons."
+ "hinweis": "Gewinde: Zoll-Gewinde (UNC und UNF) rechnen jetzt mit der genauen Steigung, zum Beispiel 1,4111 statt 1,41 mm; Große Außengewinde ab M20 werden mit glatten Bögen gefräst statt mit vielen kleinen Geraden; Neu unten: Schalter für die Maße, links mm, rechts inch. Dein Teil bleibt dabei offen.",
+ "hinweis_en": "Threads: inch threads (UNC and UNF) now use the exact pitch, for example 1.4111 instead of 1.41 mm; Large external threads from M20 up are milled with smooth arcs instead of many short lines; New at the bottom: a switch for the units, mm on the left, inch on the right. Your part stays open."
 }
